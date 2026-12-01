@@ -66,13 +66,4 @@ src/
   pages/Index.tsx    página principal
 ```
 
-## Publicar
 
-Para o código ir para o GitHub e a aplicação ir para o Vercel:
-
-1. Crie um repositório no GitHub e envie o código.
-2. No Vercel, importe o repositório. Ele detecta o Vite sozinho: build `npm run build`, pasta de saída `dist`.
-
-## Sobre o e-mail
-
-Esta aplicação não envia e-mail. Ela gera o resumo em HTML, que você abre no navegador e copia para o Outlook, ou anexa junto com o Excel. O envio automático pelo Outlook está no robô Python (`conciliador.py`), na pasta `projetos/01-conciliacao-lancamento-bancario`.
